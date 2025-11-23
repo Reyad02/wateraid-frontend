@@ -1,0 +1,46 @@
+@import "tailwindcss";
+.text-primary {
+  color: #0ea5e9;
+}
+.text-secondary {
+  color: #06d6b4;
+}
+.bg-primary {
+  background-color: #0369a1;
+}
+.bg-secondary {
+  background-color: #d9d9d9;
+}
+
+.faq-collapse .ant-collapse-item {
+  border-radius: 8px;
+  margin-bottom: 18px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  background-color: #ffffff;
+  border: none;
+}
+
+.faq-collapse .ant-collapse-header {
+  padding: 20px !important;
+  border-radius: inherit !important;
+}
+
+.faq-collapse .ant-collapse-item-active {
+  border-bottom: none !important;
+}
+
+.faq-collapse .ant-collapse-content {
+  border-top: none !important;
+}
+
+.ant-collapse-content-box {
+  padding-top: 0px !important;
+}
+
+.ant-collapse>.ant-collapse-item:first-child{
+  border-radius: 8px 8px 8px 8px !important;
+}
+.ant-collapse>.ant-collapse-item:last-child{
+  border-radius: 8px 8px 8px 8px !important;
+}
